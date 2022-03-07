@@ -23,28 +23,29 @@
 * Rating: (T) ESRB
 * Target: Casual Gamers (16+)
 ## 1.1 High Concept
-Totally, Definitely, Useful Superpowers or TDUS, is a 3D offset-based video game. Players find resources around the world. Each resource has a random weight attached to a certain superpower. Unfortunately, these superpowers are cool but have major side effects. Players will compete with each other to see whose useless superpower is the strongest in battlegrounds-styled game. 
-> You've played battlegrounds on PC eh? Think you could defeat your enemies with a power that works against you? Go ahead, ill wait. 
+Laser JUMP! is a 3D First-Person-based video game. Players begin on a platform and must reach the end. The player must use lasers to tag floating bowling pins that spawn randomly. Suddenly, a floating block will appear and the player must continue to JUMP! towards the goal. BUT wait... What if the blocks move???!!
+
+> You've tried those boring jumping games, but have you tried laser JUMP!? Go jump while tagging bowling pins in the air! Careful... try not to fall to your death...
 # 2. Game Features
 ## 2.1 Unique Selling Points
-* Comedically funny powers that work against you
-* Battlegrounds but a twist where gathering supplies could be the end
-* Crafting system where no power is guaranteed with the same ingredients 
+* Lasers and bowling pins
+* Jumping while tagging with lasers 
+* Dynamic movement system
 ## 2.2 Other Features
 * Low running requirements with polygon-based graphics
-* Fast-paced. Games last less than 30 minutes
-* Constant Action
+* Fast-paced. Games last less than 10 minutes
+* Constant adrenaline trying not to fall
 * Anything could go wrong...
 # 3. Platform Requirements
 * GTX 970+ or AMD 400 series
 * Modern i7 or similar AMD CPU
 * 30GB of space
 # 4. Game Objectives
-* The objective of this game is simple. This is what makes it so fast-paced and hectic. Quickly find resources and open a crafting menu. Combine these ingredients to produce a TDUS power. 
-* After gaining power, help your team defeat the enemy before your powers end up defeating you.
+* The objective of this game is simple. This is what makes it so fast-paced and hectic. Quickly shoot bowling pins while jumping toward the goal. If you fall... you die...
+* After completing the first mission you must traverse another scene full of moving surprises...
 # 5. Game Synopsis 
-The players land on a strange planet. They have been cryogenically frozen by alien overlords for a million years. This planet has an abundance of resources and players are dying of starvation. They gather these resources to make food. Soon, the players realize their body is reacting in strange ways to the food resulting in powers. But these powers are not the kind they want... They must defeat their enemies, and if they are successful, the aliens will set them free. 
+The players land on a strange planet. They have been cryogenically frozen by alien overlords for a million years. This planet has an abundance of resources and players are dying of starvation. In order to get food, they must tag bowling pins and jump through an obstacle course towards the green portal. If successful, the alien overlords will set them free and provide them with food.
 ## 5.1 Story Setting
 The game is on a section of a planet. There are resources such as plants and animals which they can kill. The terrain is rugged with abandoned buildings everywhere. This looks like Earth... only if humanity had been extinct for a very long time.
 ## 5.2 Players Role
-The player must quickly craft a TDUS power. They must defeat their enemies and escape the aliens who are using the remaining humanity for entertainment.
+The player must quickly tag bowling pins. They must defeat the obstacle course and escape the aliens who are using the remaining humanity for entertainment.
