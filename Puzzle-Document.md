@@ -1,0 +1,2 @@
+# Gameplay and strategy:
+To win in Laser JUMP! you must shoot the pins and jump on the obstacles. You can move around with WASD and rotate the camera using your mouse. The R key will reload your rifle while the left mouse clicks fires and launches a projectile. Each time a pin is destroyed, an obstacle is spawned. Each time an obstacle is touched, a pin is spawned. Eventually, a portal will spawn, and if you jump into it, you will be taken to the next level or win the game. 
